@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Plouse Prono</title>
+</head>
+<body>
+  <h1>Bienvenue sur Plouse Prono</h1>
+  <p>Analyse sportive élite. Prédictions robustes. Accès premium.</p>
+  <a href="/login">Connexion Admin</a>
+</body>
+</html>
