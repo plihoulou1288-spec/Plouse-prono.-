@@ -3,10 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <title>Plouse Prono</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    .content {
+      margin: 40px auto;
+      max-width: 600px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #0070f3;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    a.button:hover {
+      background: #005bb5;
+    }
+  </style>
 </head>
 <body>
-  <h1>Bienvenue sur Plouse Prono</h1>
-  <p>Analyse sportive élite. Prédictions robustes. Accès premium.</p>
-  <a href="/login">Connexion Admin</a>
+  <header>
+    <h1>Bienvenue sur Plouse Prono</h1>
+  </header>
+  <div class="content">
+    <p>Analyse sportive élite. Prédictions robustes. Accès premium.</p>
+    <a href="/login" class="button">Connexion Admin</a>
+  </div>
 </body>
 </html>
